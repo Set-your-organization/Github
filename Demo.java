@@ -1,3 +1,4 @@
+import java.util.InputMismatchException;
 import java.util.Scanner;
 
 public class Demo {
@@ -51,7 +52,7 @@ public class Demo {
             System.out.println("Result: " + result);
         } catch (ArithmeticException e) {
             System.out.println("Error: " + e.getMessage());
-        } catch (java.util.InputMismatchException e) {
+        } catch (InputMismatchException e) {
             System.out.println("Error: please enter a valid number");
         }
     }
